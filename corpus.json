@@ -1,0 +1,21 @@
+{
+ "corpus": "br/bahia/municipal/acts",
+ "path": "brazil/bahia/municipal/acts",
+ "acts": 14,
+ "future_branch": "futuro",
+ "publisher": "Câmaras Municipais de Bahia (SAPL)",
+ "name": "Bahia: municipal chambers",
+ "code": "BR-BA-MUNICIPAL",
+ "language": "pt",
+ "coverage": "14 acts, 14 dated versions from 2026-07-06 to 2026-08-14; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2026-07-06",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmaras Municipais de Bahia (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
